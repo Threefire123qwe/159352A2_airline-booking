@@ -57,7 +57,7 @@ function generateFlights() {
   const flights = [];
 
   // Start from Monday 1 June 2026.
-  const startMonday = new Date("2026-05-25T00:00:00+12:00");
+  const startMonday = new Date("2026-05-25T12:00:00+12:00");
 
   for (let week = 0; week < 8; week++) {
     const monday = addDays(startMonday, week * 7);
